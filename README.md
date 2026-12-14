@@ -2,6 +2,8 @@
 
 Petit script pour PC en **dual boot Linux / Windows**.
 
+![Le script](docs/script.png)
+
 ## Le problème
 
 Linux stocke l'heure de l'horloge matérielle (BIOS/RTC) en **UTC**, alors que Windows la considère comme de l'**heure locale**.
